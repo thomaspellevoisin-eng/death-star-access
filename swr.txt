@@ -1,0 +1,8 @@
+swr access 1
+for=players
+number=5
+made=2026-12-31
+online=https://raw.githubusercontent.com/thomaspellevoisin-eng/death-star-access/HEAD/swr.txt
+salt=a0ea24a31c7fe47ab4bb2769d856f23d
+name=959ad6681acbf492c29e405ac099c080
+signature=rBLbezJ6kqtAMtcjLMQxPfTFgJFd8iAUhC3tohc8/dz3L+GZ6Hkx71G6g4h6Ga7vxechAU5p/S17wqBs7FUYDw==
