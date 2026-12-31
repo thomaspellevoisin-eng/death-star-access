@@ -1,15 +1,16 @@
 death_star access 1
 for=players
-number=9
+number=10
 made=2026-12-31
 online=https://raw.githubusercontent.com/thomaspellevoisin-eng/death-star-access/HEAD/access.txt
-salt=8d20356dc63d9eab940e79cf00cf9b19
-name=211e1715ea347090a70e015df523e223
-name=30e050fdeb9f17577d0469d72fef2b32
-name=35ea4cb4253782f3dcc16f5cbc8a9358
-name=55760da96c789d1bdc62bb0e21dd675f
-name=636bd89a2318997e56a34a2a7014abf8
-name=930d9d6fb255e500f4c35b7c3ddde6f7
-name=aedb699fae0dac982610ce89f2870753
-name=da683de246b7decc1116ee92210aea64
-signature=rR4DXpi81dEMncQvuJuMh2KaTCK5QgYAztGeMl5O9PgOhH9rsUz9a5YXGUnd8IggUTMB768yBF/zSRM7kweqAw==
+salt=48b7d135d8814be9c19e3acb15cc5e69
+name=07bfac1dbf9d4faee6ca940de7c2fe80
+name=0938aad10ade78a447295dd1a430327e
+name=19331b1a2672681e26cadcdfa7194ec2
+name=4fed28ca40534142d2b00d66ca42ea3d
+name=6711449581bf2337be53d01a4d161666
+name=8337345a3991165a96d7796015510a76
+name=94d6fd42546dca0ba02ca977e667091c
+name=b4f195e7ced276e1788263175dc9203e
+name=c3365874f7090201648b1321b4384800
+signature=J1dJOREeq5iiJYWH7RNIAd2o2wfAFUNVdBt5xYqMMtA9es9Vt6Tn1aEOEpnnmhhPjdE0k5dosjTvkIfKYqSdCA==

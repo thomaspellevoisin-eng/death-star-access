@@ -1,15 +1,16 @@
 swr access 1
 for=players
-number=9
+number=10
 made=2026-12-31
 online=https://raw.githubusercontent.com/thomaspellevoisin-eng/death-star-access/HEAD/swr.txt
-salt=07cc26a645e65cbc1c60d5063235fe72
-name=0397c1aaaa502bab5dfa5fa84618ccba
-name=4d5137bbfff35fde4105638118905928
-name=64505284becd8efba81612d8dcf22562
-name=7af7214342b0261cb129a99a2f44f9dc
-name=b0f9c884f9d50e5ef4a7124ecae75a30
-name=c06be1afc7dc60ac6eea61eca36b2e51
-name=cf2b122856bfe8b1daf98e5bfcd95bbc
-name=eca5145b6a13c2c9cc968962308419f0
-signature=DM0ySvrdUHG9bbrLDNO5XUYeepkbJ+ZP2RgSmpvPakfe5BmW00BUY3LSfl2hhHJTtIcqAP6/M7MppitxWjibBA==
+salt=9aea0820681f12ba4235416cd24f4540
+name=06e755037592e2449f345593a27f3b9d
+name=27ad0c9e7d9afe6eae273c6ddd6ba508
+name=3b65380fcd669b9bed6873bf381fcf6e
+name=4a9c808c548befc90e9a113d34d92caa
+name=4b4143ba398ee026efe73db6ac9cce20
+name=536007efc37c2826359df52ef20efb82
+name=6a2c02cce0dd06cb7e96eb5e4ca8fd6f
+name=6e13b7d699f12312ea119aa3a6f95830
+name=a3aa9a6d78771602217addd2f4540fcf
+signature=uaTuG1T0MQxcURzVxND1AgcH1vmAK83JScEIgQfy7dlsMioq4uIuFTUVjlJiKQR83VlndTlFYsSPRB2tmDO4Bg==
