@@ -1,8 +1,9 @@
 death_star access 1
 for=players
-number=5
+number=6
 made=2026-12-31
 online=https://raw.githubusercontent.com/thomaspellevoisin-eng/death-star-access/HEAD/access.txt
-salt=8b15fc48681ac8cb340da8c9a3d3ede8
-name=27777dc95ee66ad29602e0eb7e01b616
-signature=VjPSGIp1d0N66jyCOKaT8WZdkWKX+diXwXwtbnXzyUiqwPG1y0g7CQzNOstNjup3CAir5wwg0e5g4sS9lOsGBA==
+salt=e3456420bdb4dc92a29c03021c82fe99
+name=0039960b2399677b13549ff90b452988
+name=717a1d34f661b7f149b9f9e69b9b62b0
+signature=YPc5eh/OigSn3KAOrIwXPTdSc5s25LVicNTpDglU2axOf06GPXNQWeNeOlCKuk02s8duUK8bQeP5DTfG2w39DA==
