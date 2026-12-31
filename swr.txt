@@ -1,9 +1,11 @@
 swr access 1
 for=players
-number=6
+number=7
 made=2026-12-31
 online=https://raw.githubusercontent.com/thomaspellevoisin-eng/death-star-access/HEAD/swr.txt
-salt=d395ab4802b215064a6b68848bee05c4
-name=23a7e4960abe199401b72046cf2dfb63
-name=ef5255538616dbc00e42e5334af3408e
-signature=4p04dey6E4Kj+os8CUVuh9taWI0dE8I/PvYMMYBOO0r4iC1nBml6bj6P5Rth2vaxmqdeMOQawAOwVQ3+BNIyBw==
+salt=c4e01da11c2ec8c1bfc6e55a781f1000
+name=4135aa2fcfd1ac2f3965e618d4261946
+name=46ba3099b9358713701a5d9a77269bee
+name=7614cdc8e2061e88c44f1e08ee54416e
+name=8dde58fb48e6ab9397d774ec8d7d9984
+signature=G0fdtQM3plGSfGnaBu3I+x/N+bW2zel50AB7VcLL1D+exprwVf/UBZIVHc6WY2ChB6DVEPFRZberfbKjf+qXAA==
