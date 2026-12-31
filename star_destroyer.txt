@@ -1,11 +1,12 @@
 star_destroyer access 1
 for=players
-number=7
+number=8
 made=2026-12-31
 online=https://raw.githubusercontent.com/thomaspellevoisin-eng/death-star-access/HEAD/star_destroyer.txt
-salt=8a0f31d7f7299bdec7a9173c25b4bf08
-name=1f96060e25317b08a100cea0be41e74e
-name=2b7f02f952aa5ecb94065323ed944302
-name=8fb9a1a423d6fb321b4cab74e2863f93
-name=fa5c897b53845a548927751b9f26a23c
-signature=4KrdU4Xlb99skTFOZRLsfc+wnfvDhdHKOFla1+Eh4y9ii5We07ElvYgXMWReaBHcTmqKCsFmteG0yNtO0D4dBg==
+salt=d8f9670ddaa6a961cb4df9d45417b23c
+name=16516fa74e98adedbf693b618fae73ea
+name=4afb5a1804151940d7d72fcf99901d72
+name=76d99bed35ed03667e45c979bce13b37
+name=8f95248562b9f966948899cd7a2fc5ef
+name=d2bff2d72b0800569781d68a87b020a9
+signature=KFiDSMZBbcqJfwVVz5CF+umRFeYpmYhJB0FCYsU5vie2rt4bN8Edde9GXwT7O6JPcCUsiePLROssB2cXqR/kBw==
